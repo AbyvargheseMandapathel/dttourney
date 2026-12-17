@@ -1,14 +1,16 @@
 # dttourney
 
+> Daily Tourneys is a website which helps connecting esports organisation with users and acts as a platform to advertised your events
+
 ## About
 
 Daily Tourneys is a website which helps connecting esports organisation with users and acts as a platform to advertised your events
 
-- **Main language:** JavaScript
-- **Origin:** This is an original repository.
-- **Last updated:** 2022-10-16
+## Tech stack
 
-## Files
+- **Main language:** JavaScript
+
+## Project structure
 
 - `.breakpoints`
 - `.gitignore`
@@ -28,9 +30,20 @@ Daily Tourneys is a website which helps connecting esports organisation with use
 - `static/`
 - `templates/`
 
+## Getting started
+
+```bash
+pip install -r requirements.txt
+python manage.py runserver
+```
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
 
 ## Original notes
 
